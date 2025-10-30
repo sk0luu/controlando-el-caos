@@ -1,0 +1,13 @@
+# Carpeta de compilación
+/bin/
+
+# Archivos de Eclipse
+/.classpath
+/.project
+/.settings/
+
+# Archivos de logs
+*.log
+
+# Archivos temporales del sistema
+.DS_Store
